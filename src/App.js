@@ -13,7 +13,7 @@ function App() {
   const [isAdmin, setIsAdmin] = useState(false);
   const [editId, setEditId] = useState("");
 
-  const API = "http://localhost:5000";
+  const API = "https://storage-backend-d4kq.onrender.com";
 
   // Signup
   const signup = async () => {
